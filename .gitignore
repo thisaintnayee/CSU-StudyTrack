@@ -1,0 +1,16 @@
+
+# Database credentials
+config/database.php
+
+# Database exports
+database/*.sql
+
+# Temporary testing
+test_connection.php
+
+# Environment files
+.env
+
+# Windows files
+desktop.ini
+Thumbs.db

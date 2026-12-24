@@ -1,0 +1,933 @@
+@import url("dashboard.css");
+
+/* ========================================
+   PAGE HEADING
+======================================== */
+
+.heading {
+    margin-bottom: 30px;
+}
+
+.heading h1 {
+    margin: 10px 0;
+
+    font-size: 34px;
+    font-weight: 750;
+
+    color: var(--green-dark);
+}
+
+.heading p {
+    font-size: 14px;
+    line-height: 1.6;
+
+    color: var(--text-muted);
+}
+
+.heading.split,
+.subjects-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.heading-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.subjects-heading .btn {
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+/* ========================================
+   SUBJECT COUNTER
+======================================== */
+
+.subject-summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 9px 15px;
+    margin-bottom: 20px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    color: var(--green-dark);
+
+    background: linear-gradient(
+        145deg,
+        #ffffff90,
+        #ffffff35
+    );
+
+    border: 1px solid #ffffffb0;
+    border-radius: 30px;
+
+    box-shadow: inset 0 1px 3px #ffffff80;
+}
+
+.subject-summary i {
+    color: var(--green);
+    font-size: 13px;
+}
+
+/* ========================================
+   SUBJECT GRID
+======================================== */
+
+.subject-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 24px;
+
+    align-items: stretch;
+}
+
+/* Preserve existing task grid compatibility */
+
+.task-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 24px;
+}
+
+/* ========================================
+   SUBJECT CARDS
+======================================== */
+
+.subject-card {
+    position: relative;
+    isolation: isolate;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    min-width: 0;
+    min-height: 260px;
+
+    padding: 26px;
+
+    background: linear-gradient(
+        145deg,
+        #ffffffb0,
+        #ffffff35
+    );
+
+    backdrop-filter: blur(25px) saturate(160%);
+    -webkit-backdrop-filter: blur(25px) saturate(160%);
+
+    border: 1px solid #ffffffb0;
+    border-radius: 28px;
+
+    box-shadow:
+        0 12px 35px #173e2e12,
+        inset 0 1px 3px #ffffff;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.subject-card:hover {
+    transform: translateY(-4px);
+
+    border-color: #ffffff;
+
+    box-shadow:
+        0 16px 40px #173e2e20,
+        inset 0 1px 3px #ffffff;
+}
+
+/* ========================================
+   LIQUID GLASS CARD SHINE
+======================================== */
+
+.subject-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: -100%;
+
+    width: 65%;
+    height: 100%;
+
+    background: linear-gradient(
+        110deg,
+        transparent,
+        #ffffff55,
+        transparent
+    );
+
+    transform: skewX(-20deg);
+
+    transition: left 0.8s ease;
+
+    pointer-events: none;
+
+    z-index: -1;
+}
+
+.subject-card:hover::before {
+    left: 150%;
+}
+
+/* ========================================
+   SUBJECT CARD HEADER
+======================================== */
+
+.subject-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    width: 100%;
+
+    margin-bottom: 22px;
+}
+
+/* ========================================
+   SUBJECT ICON
+======================================== */
+
+.subject-card .icon-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 52px;
+    height: 52px;
+
+    flex-shrink: 0;
+
+    background: linear-gradient(
+        145deg,
+        #e6fff0,
+        #91c6a9
+    );
+
+    color: var(--green-dark);
+
+    font-size: 22px;
+
+    border: 1px solid #ffffffb0;
+    border-radius: 16px;
+
+    box-shadow:
+        inset 0 2px 4px #ffffff80,
+        0 4px 10px #173e2e08;
+}
+
+/* ========================================
+   SUBJECT BADGE
+======================================== */
+
+.subject-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 6px 10px;
+
+    font-size: 10px;
+    font-weight: 750;
+    letter-spacing: 0.6px;
+
+    color: var(--green);
+
+    background: #d9f0e2;
+
+    border: 1px solid #b4d9c2;
+    border-radius: 30px;
+
+    white-space: nowrap;
+}
+
+/* ========================================
+   SUBJECT INFORMATION
+======================================== */
+
+.subject-card h2 {
+    width: 100%;
+
+    margin-bottom: 12px;
+
+    font-size: 23px;
+    font-weight: 750;
+    line-height: 1.4;
+
+    color: var(--green-dark);
+
+    overflow-wrap: anywhere;
+}
+
+.subject-card p {
+    font-size: 14px;
+    line-height: 1.6;
+
+    color: var(--text-muted);
+}
+
+.subject-task-count {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+
+    margin-bottom: 20px;
+
+    font-weight: 500;
+}
+
+.subject-task-count i {
+    margin-right: 2px;
+
+    font-size: 13px;
+
+    color: var(--green);
+}
+
+/* ========================================
+   SUBJECT CARD DIVIDER
+======================================== */
+
+.subject-divider {
+    width: 100%;
+    height: 1px;
+
+    margin-top: auto;
+    margin-bottom: 18px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #173e2e25,
+        transparent
+    );
+}
+
+/* ========================================
+   SUBJECT ACTIONS
+======================================== */
+
+.subject-actions {
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+}
+
+/* ========================================
+   VIEW TASKS BUTTON
+======================================== */
+
+.subject-card .btn.outline {
+    appearance: none;
+    -webkit-appearance: none;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    width: 100%;
+    min-height: 44px;
+
+    padding: 12px 16px;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+
+    color: var(--green-dark);
+
+    background: linear-gradient(
+        145deg,
+        #ffffffb0,
+        #ffffff40
+    );
+
+    border: 1px solid #ffffffc0;
+    border-radius: 14px;
+
+    box-shadow:
+        inset 0 1px 3px #ffffff90,
+        0 3px 8px #173e2e05;
+
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.subject-card .btn.outline i {
+    color: var(--green);
+
+    transition: transform 0.25s ease;
+}
+
+.subject-card .btn.outline:hover {
+    background: linear-gradient(
+        145deg,
+        #f0fff6,
+        #c5e7d3
+    );
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        inset 0 1px 3px #ffffff,
+        0 4px 12px #173e2e12;
+}
+
+.subject-card .btn.outline:hover i {
+    transform: translateX(4px);
+}
+
+/* ========================================
+   EMPTY SUBJECT STATE
+======================================== */
+
+.subject-empty {
+    grid-column: 1 / -1;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+
+    min-height: 320px;
+
+    padding: 40px;
+
+    text-align: center;
+}
+
+.subject-empty .empty-icon {
+    width: 76px;
+    height: 76px;
+
+    margin-bottom: 8px;
+
+    font-size: 32px;
+
+    background: linear-gradient(
+        145deg,
+        #e6fff0,
+        #91c6a9
+    );
+
+    border: 1px solid #ffffffb0;
+    border-radius: 22px;
+
+    box-shadow:
+        inset 0 2px 4px #ffffff80,
+        0 6px 16px #173e2e10;
+}
+
+.subject-empty h2 {
+    font-size: 26px;
+    font-weight: 750;
+
+    color: var(--green-dark);
+}
+
+.subject-empty p {
+    max-width: 420px;
+
+    font-size: 14px;
+    line-height: 1.8;
+
+    color: var(--text-muted);
+}
+
+.subject-empty .btn {
+    margin-top: 8px;
+}
+
+/* ========================================
+   SHARED EMPTY STATE
+======================================== */
+
+.empty-state {
+    padding: 30px;
+
+    text-align: center;
+
+    color: var(--text-muted);
+}
+
+.empty-state h2 {
+    margin-bottom: 12px;
+}
+
+.empty-state .btn {
+    margin-top: 20px;
+}
+
+/* ========================================
+   SHARED FORM STYLING
+======================================== */
+
+.task-form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+
+    width: 100%;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    min-width: 0;
+}
+
+.form-group label,
+.task-form label {
+    font-size: 13px;
+    font-weight: 700;
+
+    color: var(--green-dark);
+}
+
+/* ========================================
+   SHARED FORM INPUTS
+======================================== */
+
+.task-form input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"]),
+.task-form textarea,
+.task-form select {
+    width: 100%;
+    min-height: 48px;
+
+    padding: 12px 16px;
+
+    font-family: inherit;
+    font-size: 14px;
+
+    color: var(--green-dark);
+
+    background: #ffffff90;
+
+    border: 1px solid #ffffffb0;
+    border-radius: 14px;
+
+    box-shadow: inset 0 1px 3px #173e2e08;
+
+    outline: none;
+
+    transition:
+        background 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.task-form textarea {
+    min-height: 120px;
+
+    resize: vertical;
+
+    line-height: 1.7;
+}
+
+.task-form input::placeholder,
+.task-form textarea::placeholder {
+    color: #829b8e;
+}
+
+.task-form input:focus,
+.task-form textarea:focus,
+.task-form select:focus {
+    background: #ffffff;
+
+    border-color: #80b99b;
+
+    box-shadow: 0 0 0 3px #80b99b30;
+}
+
+.task-form select {
+    cursor: pointer;
+}
+
+.task-form select option {
+    background: #f4fff8;
+
+    color: var(--green-dark);
+}
+
+.task-form input[type="date"],
+.task-form input[type="time"],
+.task-form input[type="datetime-local"] {
+    color-scheme: light;
+}
+
+/* ========================================
+   FORM ROW
+======================================== */
+
+.form-row {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+/* ========================================
+   FORM HELPER TEXT
+======================================== */
+
+.form-help,
+.helper-text {
+    font-size: 12px;
+    line-height: 1.6;
+
+    color: var(--text-muted);
+}
+
+/* ========================================
+   FORM ACTIONS
+======================================== */
+
+.form-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    margin-top: 10px;
+}
+
+/* ========================================
+   SHARED BUTTON VARIATIONS
+======================================== */
+
+.btn.green {
+    color: #ffffff;
+
+    background: linear-gradient(
+        145deg,
+        #4d9970,
+        #287b50,
+        #173e2e
+    );
+
+    border: 1px solid #79b895;
+
+    box-shadow:
+        inset 0 1px 3px #ffffff40,
+        0 5px 14px #173e2e15;
+}
+
+.btn.danger {
+    color: #b43b2d;
+
+    background: linear-gradient(
+        145deg,
+        #fff0e9,
+        #ffddd6
+    );
+
+    border: 1px solid #efb5a9;
+}
+
+.btn:disabled {
+    opacity: 0.5;
+
+    cursor: not-allowed;
+
+    transform: none;
+}
+
+/* ========================================
+   SHARED ALERT MESSAGES
+======================================== */
+
+.alert {
+    padding: 14px 18px;
+    margin-bottom: 20px;
+
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.6;
+
+    border: 1px solid transparent;
+    border-radius: 14px;
+}
+
+.alert.success {
+    color: #237446;
+
+    background: #d4f2df;
+
+    border-color: #a5d8b8;
+}
+
+.alert.error {
+    color: #b43b2d;
+
+    background: #ffddd6;
+
+    border-color: #efb5a9;
+}
+
+/* ========================================
+   SHARED MODAL
+   PRESERVED FOR EXISTING TASK FEATURES
+======================================== */
+
+.modal:not(dialog) {
+    position: fixed;
+    inset: 0;
+
+    display: none;
+    align-items: center;
+    justify-content: center;
+
+    padding: 24px;
+
+    background: #173e2e55;
+
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+
+    z-index: 9999;
+}
+
+.modal:not(dialog):target,
+.modal:not(dialog).show,
+.modal:not(dialog).active {
+    display: flex;
+}
+
+.modal:not(dialog) > .card,
+.modal:not(dialog) > .modal-content {
+    position: relative;
+
+    width: 100%;
+    max-width: 580px;
+    max-height: 90vh;
+
+    padding: 30px;
+
+    overflow-y: auto;
+
+    background: linear-gradient(
+        145deg,
+        #f4fff8,
+        #d0e7db,
+        #fff0c9
+    );
+
+    border: 1px solid #ffffff;
+    border-radius: 28px;
+
+    box-shadow: 0 24px 80px #173e2e40;
+}
+
+/* ========================================
+   NATIVE DIALOG SUPPORT
+======================================== */
+
+dialog.modal,
+dialog.task-modal {
+    position: fixed;
+    inset: 0;
+
+    width: min(580px, calc(100% - 32px));
+    max-width: 580px;
+    max-height: 90vh;
+
+    margin: auto;
+    padding: 30px;
+
+    color: var(--green-dark);
+
+    background: linear-gradient(
+        145deg,
+        #f4fff8,
+        #d0e7db,
+        #fff0c9
+    );
+
+    border: 1px solid #ffffff;
+    border-radius: 28px;
+
+    box-shadow: 0 24px 80px #173e2e40;
+
+    overflow-y: auto;
+}
+
+dialog.modal:not([open]),
+dialog.task-modal:not([open]) {
+    display: none;
+}
+
+dialog.modal::backdrop,
+dialog.task-modal::backdrop {
+    background: #173e2e65;
+
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   SMALL LAPTOPS
+======================================== */
+
+@media (max-width: 1250px) {
+
+    .subject-grid,
+    .task-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .subject-card {
+        padding: 24px;
+    }
+
+}
+
+/* ========================================
+   TABLETS
+======================================== */
+
+@media (max-width: 900px) {
+
+    .subjects-heading {
+        flex-wrap: wrap;
+    }
+
+    .subject-card h2 {
+        font-size: 21px;
+    }
+
+    .subject-grid {
+        gap: 18px;
+    }
+
+}
+
+/* ========================================
+   MOBILE DEVICES
+======================================== */
+
+@media (max-width: 650px) {
+
+    .subject-grid,
+    .task-grid {
+        grid-template-columns: 1fr;
+
+        gap: 16px;
+    }
+
+    .subject-card {
+        min-height: 230px;
+
+        padding: 22px;
+
+        border-radius: 22px;
+    }
+
+    .heading h1 {
+        font-size: 28px;
+    }
+
+    .heading.split,
+    .subjects-heading {
+        flex-wrap: wrap;
+
+        gap: 18px;
+    }
+
+    .subjects-heading .btn {
+        width: 100%;
+    }
+
+    .subject-card-header {
+        margin-bottom: 18px;
+    }
+
+    .subject-card h2 {
+        font-size: 21px;
+    }
+
+    .subject-empty {
+        min-height: 280px;
+
+        padding: 26px;
+    }
+
+    .subject-empty h2 {
+        font-size: 23px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+
+        gap: 16px;
+    }
+
+    .form-actions {
+        flex-wrap: wrap;
+    }
+
+    .form-actions .btn {
+        flex: 1;
+    }
+
+    .modal:not(dialog) {
+        padding: 16px;
+    }
+
+    .modal:not(dialog) > .card,
+    .modal:not(dialog) > .modal-content,
+    dialog.modal,
+    dialog.task-modal {
+        padding: 22px;
+
+        border-radius: 22px;
+    }
+
+}
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .subject-card,
+    .subject-card::before,
+    .subject-card .btn,
+    .subject-card .btn i {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}

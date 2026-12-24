@@ -1,0 +1,1288 @@
+@import url("subjects.css");
+
+/* ========================================
+   PAGE CONTENT
+======================================== */
+
+.progress-page .content {
+    padding: 32px 40px;
+}
+
+.progress-page .heading {
+    margin-bottom: 28px;
+}
+
+.progress-page .heading h1 {
+    font-size: 36px;
+    font-weight: 750;
+    line-height: 1.2;
+
+    color: #173e2e;
+
+    margin: 8px 0;
+}
+
+.progress-page .heading p {
+    font-size: 14px;
+    line-height: 1.6;
+
+    color: #587568;
+
+    margin: 0;
+}
+
+/* ========================================
+   STATISTICS GRID
+======================================== */
+
+.progress-page .stats-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 24px;
+
+    margin-bottom: 24px;
+
+    align-items: stretch;
+}
+
+/* ========================================
+   LIQUID GLASS CARD DESIGN
+======================================== */
+
+.progress-page .stat-card,
+.progress-page .goal-card,
+.progress-page .activity-card {
+    position: relative;
+
+    min-width: 0;
+
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        145deg,
+        #ffffffb0,
+        #ffffff35
+    );
+
+    backdrop-filter: blur(25px) saturate(160%);
+
+    -webkit-backdrop-filter:
+        blur(25px) saturate(160%);
+
+    border: 1px solid #ffffffb0;
+
+    border-radius: 24px;
+
+    box-shadow:
+        0 12px 35px #173e2e12,
+        inset 0 1px 3px #ffffff;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* ========================================
+   STATISTICS CARDS
+======================================== */
+
+.progress-page .stat-card {
+    display: flex;
+
+    flex-direction: row;
+
+    align-items: center;
+
+    gap: 18px;
+
+    min-height: 115px;
+
+    height: auto;
+
+    padding: 22px;
+
+    margin: 0;
+}
+
+.progress-page .stat-card:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 16px 35px #173e2e20,
+        inset 0 1px 3px #ffffff;
+}
+
+/* ========================================
+   STATISTICS INFORMATION
+======================================== */
+
+.progress-page .stat-info {
+    min-width: 0;
+}
+
+.progress-page .stat-number {
+    font-size: 36px;
+
+    font-weight: 800;
+
+    line-height: 1.1;
+
+    color: #173e2e;
+
+    margin: 0 0 7px;
+}
+
+.progress-page .stat-info p {
+    font-size: 14px;
+
+    font-weight: 500;
+
+    color: #587568;
+
+    margin: 0;
+}
+
+/* ========================================
+   STATISTICS ICONS
+======================================== */
+
+.progress-page .stat-card .icon-box {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 52px;
+
+    height: 52px;
+
+    flex-shrink: 0;
+
+    margin: 0;
+
+    font-size: 23px;
+
+    border-radius: 16px;
+
+    box-shadow:
+        inset 0 2px 4px #ffffff80;
+}
+
+/* COMPLETED ICON */
+
+.progress-page .stat-card .completed-icon {
+    background: linear-gradient(
+        145deg,
+        #e6fff0,
+        #91c6a9
+    );
+
+    color: #246b45;
+}
+
+/* PENDING ICON */
+
+.progress-page .stat-card .pending-icon {
+    background: linear-gradient(
+        145deg,
+        #fff1bc,
+        #f6c35d
+    );
+
+    color: #946419;
+}
+
+/* OVERALL PROGRESS ICON */
+
+.progress-page .stat-card .progress-icon {
+    background: linear-gradient(
+        145deg,
+        #e0f2ff,
+        #a5cce3
+    );
+
+    color: #426b92;
+}
+
+/* ========================================
+   MAIN PROGRESS GRID
+======================================== */
+
+.progress-page .progress-grid {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.3fr)
+        minmax(0, 1fr);
+
+    gap: 24px;
+
+    align-items: stretch;
+
+    margin: 0;
+}
+
+/* ========================================
+   EQUAL CARD HEIGHT AND ALIGNMENT
+======================================== */
+
+.progress-page .goal-card,
+.progress-page .activity-card {
+    display: flex;
+
+    flex-direction: column;
+
+    align-self: stretch;
+
+    width: 100%;
+
+    height: auto;
+
+    min-height: 0;
+
+    min-width: 0;
+
+    padding: 24px;
+
+    margin: 0;
+
+    border-radius: 24px;
+
+    box-sizing: border-box;
+}
+
+/* ========================================
+   GOAL PROGRESS ARRANGEMENT
+======================================== */
+
+.progress-page .goal-card {
+    justify-content: flex-start;
+
+    gap: 20px;
+}
+
+/* ========================================
+   GOAL HEADER
+======================================== */
+
+.progress-page .goal-header {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 16px;
+
+    margin: 0;
+
+    padding: 0;
+}
+
+/* ========================================
+   EYEBROW LABELS
+======================================== */
+
+.progress-page .goal-header .eyebrow,
+.progress-page .activity-header .eyebrow {
+    font-size: 11px;
+
+    font-weight: 750;
+
+    letter-spacing: 1.5px;
+
+    color: #287b50;
+
+    margin: 0 0 6px;
+}
+
+/* ========================================
+   CARD HEADINGS
+======================================== */
+
+.progress-page .goal-header h2,
+.progress-page .activity-header h2 {
+    font-size: 24px;
+
+    font-weight: 750;
+
+    line-height: 1.3;
+
+    color: #173e2e;
+
+    margin: 0;
+}
+
+/* ========================================
+   OVERALL PERCENTAGE
+======================================== */
+
+.progress-page .goal-percentage {
+    font-size: 42px;
+
+    font-weight: 800;
+
+    line-height: 1;
+
+    color: #287b50;
+
+    margin: 0;
+
+    flex-shrink: 0;
+}
+
+/* ========================================
+   GROUPED PROGRESS BAR SECTION
+======================================== */
+
+.progress-page .goal-progress-body {
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: flex-start;
+
+    gap: 10px;
+
+    width: 100%;
+
+    margin: 0;
+
+    padding: 0;
+}
+
+/* ========================================
+   COMPLETION RATE LABEL
+======================================== */
+
+.progress-page .completion-label {
+    font-size: 13px;
+
+    font-weight: 600;
+
+    line-height: 1.5;
+
+    color: #587568;
+
+    margin: 0;
+}
+
+/* ========================================
+   PROGRESS BAR TRACK
+======================================== */
+
+.progress-page .goal-bar {
+    position: relative;
+
+    width: 100%;
+
+    height: 15px;
+
+    flex-shrink: 0;
+
+    margin: 0;
+
+    padding: 0;
+
+    background: #173e2e15;
+
+    border-radius: 30px;
+
+    overflow: hidden;
+
+    box-shadow:
+        inset 0 2px 4px #00000012;
+}
+
+/* ========================================
+   LIQUID GLASS PROGRESS FILL
+======================================== */
+
+.progress-page .goal-bar > span {
+    position: relative;
+
+    display: block;
+
+    height: 100%;
+
+    max-width: 100%;
+
+    background: linear-gradient(
+        90deg,
+        #278657,
+        #91bc68,
+        #ffc34a,
+        #f59b42
+    );
+
+    border-radius: 30px;
+
+    overflow: hidden;
+
+    box-shadow:
+        inset 0 1px 3px #ffffff80;
+
+    transition: width 0.6s ease;
+}
+
+/* ========================================
+   ANIMATED GLASS SHINE
+======================================== */
+
+.progress-page .goal-bar > span::after {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        110deg,
+        transparent 25%,
+        #ffffff90 50%,
+        transparent 75%
+    );
+
+    animation: progressGlassShine 3s infinite;
+
+    pointer-events: none;
+}
+
+@keyframes progressGlassShine {
+
+    from {
+        transform: translateX(-100%);
+    }
+
+    to {
+        transform: translateX(100%);
+    }
+
+}
+
+/* ========================================
+   PROGRESS LABELS
+======================================== */
+
+.progress-page .progress-labels {
+    display: grid;
+
+    grid-template-columns:
+        1fr
+        auto
+        1fr;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin: 0;
+
+    font-size: 12px;
+
+    font-weight: 500;
+
+    color: #587568;
+}
+
+.progress-page .progress-labels span {
+    white-space: nowrap;
+}
+
+.progress-page .progress-labels span:first-child {
+    text-align: left;
+}
+
+.progress-page .progress-labels span:nth-child(2) {
+    text-align: center;
+}
+
+.progress-page .progress-labels span:last-child {
+    text-align: right;
+}
+
+/* ========================================
+   COMPLETED AND PENDING TASK SUMMARY
+======================================== */
+
+.progress-page .goal-task-summary {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 12px;
+
+    width: 100%;
+
+    margin: 0;
+}
+
+/* ========================================
+   TASK SUMMARY ITEMS
+======================================== */
+
+.progress-page .goal-task-item {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    min-width: 0;
+
+    min-height: 50px;
+
+    padding: 14px 16px;
+
+    border: 1px solid #ffffff90;
+
+    border-radius: 13px;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    line-height: 1.5;
+
+    box-sizing: border-box;
+
+    box-shadow:
+        inset 0 1px 3px #ffffff60;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.progress-page .goal-task-item:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 6px 15px #173e2e12,
+        inset 0 1px 3px #ffffff90;
+}
+
+/* ========================================
+   COMPLETED TASK COUNTER
+======================================== */
+
+.progress-page .goal-task-item.completed {
+    background: linear-gradient(
+        145deg,
+        #e6fff090,
+        #a8d6b870
+    );
+
+    color: #287b50;
+}
+
+/* ========================================
+   PENDING TASK COUNTER
+======================================== */
+
+.progress-page .goal-task-item.pending {
+    background: linear-gradient(
+        145deg,
+        #fff5d590,
+        #f5d18a70
+    );
+
+    color: #946419;
+}
+
+/* ========================================
+   TASK STATUS DOT
+======================================== */
+
+.progress-page .goal-dot {
+    display: inline-block;
+
+    width: 10px;
+
+    height: 10px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: currentColor;
+
+    box-shadow:
+        0 0 6px currentColor;
+}
+
+/* ========================================
+   MOTIVATIONAL MESSAGE
+======================================== */
+
+.progress-page .motivation {
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    width: 100%;
+
+    margin: auto 0 0;
+
+    padding: 16px;
+
+    background: linear-gradient(
+        145deg,
+        #ffffff65,
+        #b4ddc550
+    );
+
+    border: 1px solid #ffffffb0;
+
+    border-radius: 16px;
+
+    box-sizing: border-box;
+
+    box-shadow:
+        inset 0 1px 3px #ffffff80;
+}
+
+/* ========================================
+   MOTIVATION ICON
+======================================== */
+
+.progress-page .motivation-icon {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 42px;
+
+    height: 42px;
+
+    flex-shrink: 0;
+
+    background: linear-gradient(
+        145deg,
+        #e6fff0,
+        #91c6a9
+    );
+
+    color: #287b50;
+
+    font-size: 19px;
+
+    border-radius: 13px;
+
+    box-shadow:
+        inset 0 2px 4px #ffffff80;
+}
+
+/* ========================================
+   MOTIVATION TEXT
+======================================== */
+
+.progress-page .motivation-text {
+    min-width: 0;
+}
+
+.progress-page .motivation h3 {
+    font-size: 16px;
+
+    font-weight: 750;
+
+    color: #173e2e;
+
+    margin: 0 0 5px;
+
+    overflow-wrap: anywhere;
+}
+
+.progress-page .motivation p {
+    font-size: 13px;
+
+    line-height: 1.5;
+
+    color: #587568;
+
+    margin: 0;
+}
+
+/* ========================================
+   RECENT ACTIVITY CARD
+======================================== */
+
+.progress-page .activity-card {
+    justify-content: flex-start;
+
+    gap: 18px;
+}
+
+/* ========================================
+   RECENT ACTIVITY HEADER
+======================================== */
+
+.progress-page .activity-header {
+    margin: 0;
+}
+
+/* ========================================
+   RECENT ACTIVITY LIST
+======================================== */
+
+.progress-page .activity-list {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+
+    margin: 0;
+
+    max-height: 210px;
+
+    min-height: 0;
+
+    overflow-y: auto;
+
+    padding-right: 3px;
+}
+
+/* ========================================
+   ACTIVITY SCROLLBAR
+======================================== */
+
+.progress-page .activity-list::-webkit-scrollbar {
+    width: 5px;
+}
+
+.progress-page .activity-list::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.progress-page .activity-list::-webkit-scrollbar-thumb {
+    background: #91bba5;
+
+    border-radius: 20px;
+}
+
+/* ========================================
+   INDIVIDUAL ACTIVITY ROW
+======================================== */
+
+.progress-page .activity-item {
+    display: grid;
+
+    grid-template-columns:
+        34px
+        minmax(0, 1fr)
+        auto;
+
+    align-items: center;
+
+    flex-shrink: 0;
+
+    gap: 12px;
+
+    padding: 12px;
+
+    min-height: 76px;
+
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        145deg,
+        #ffffff70,
+        #ffffff20
+    );
+
+    border: 1px solid #ffffff90;
+
+    border-radius: 13px;
+
+    text-decoration: none;
+
+    color: #173e2e;
+
+    transition:
+        background 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.progress-page .activity-item:hover {
+    background: #ffffff90;
+
+    border-color: #ffffff;
+}
+
+/* ========================================
+   ACTIVITY CHECK ICON
+======================================== */
+
+.progress-page .activity-icon {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 34px;
+
+    height: 34px;
+
+    flex-shrink: 0;
+
+    background: linear-gradient(
+        145deg,
+        #e6fff0,
+        #a5d4b6
+    );
+
+    color: #287b50;
+
+    font-size: 15px;
+
+    border-radius: 50%;
+
+    box-shadow:
+        inset 0 1px 3px #ffffff80;
+}
+
+/* ========================================
+   ACTIVITY INFORMATION
+======================================== */
+
+.progress-page .activity-info {
+    min-width: 0;
+}
+
+.progress-page .activity-info h3 {
+    font-size: 13px;
+
+    font-weight: 750;
+
+    color: #173e2e;
+
+    margin: 0 0 4px;
+
+    overflow-wrap: anywhere;
+}
+
+.progress-page .activity-info p {
+    font-size: 11px;
+
+    font-weight: 500;
+
+    color: #587568;
+
+    margin: 0 0 3px;
+
+    overflow-wrap: anywhere;
+}
+
+.progress-page .activity-info small {
+    display: block;
+
+    font-size: 11px;
+
+    line-height: 1.4;
+
+    color: #587568;
+}
+
+/* ========================================
+   COMPLETED STATUS BADGE
+======================================== */
+
+.progress-page .activity-status {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: fit-content;
+
+    padding: 6px 10px;
+
+    background: #b8dfc5;
+
+    color: #24663e;
+
+    border: 1px solid #91c6a980;
+
+    border-radius: 30px;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+}
+
+/* ========================================
+   BACK TO DASHBOARD BUTTON
+======================================== */
+
+.progress-page .dashboard-button {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    width: 100%;
+
+    min-height: 42px;
+
+    height: auto;
+
+    padding: 11px 16px;
+
+    margin-top: auto;
+
+    background: linear-gradient(
+        145deg,
+        #ffffff90,
+        #ffffff30
+    );
+
+    border: 1px solid #ffffffb0;
+
+    border-radius: 13px;
+
+    color: #173e2e;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    box-sizing: border-box;
+
+    box-shadow:
+        inset 0 1px 3px #ffffff80;
+
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease;
+}
+
+.progress-page .dashboard-button:hover {
+    background: #ffffffb0;
+
+    transform: translateY(-2px);
+}
+
+/* ========================================
+   EMPTY ACTIVITY STATE
+======================================== */
+
+.progress-page .activity-empty {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 20px 12px;
+
+    text-align: center;
+}
+
+.progress-page .activity-empty .icon-box {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 46px;
+
+    height: 46px;
+
+    margin: 0 0 12px;
+
+    background: linear-gradient(
+        145deg,
+        #e6fff0,
+        #91c6a9
+    );
+
+    color: #287b50;
+
+    font-size: 20px;
+
+    border-radius: 14px;
+}
+
+.progress-page .activity-empty h3 {
+    font-size: 15px;
+
+    font-weight: 700;
+
+    color: #173e2e;
+
+    margin: 0 0 6px;
+}
+
+.progress-page .activity-empty p {
+    font-size: 13px;
+
+    line-height: 1.6;
+
+    color: #587568;
+
+    margin: 0;
+}
+
+/* ========================================
+   KEYBOARD ACCESSIBILITY
+======================================== */
+
+.progress-page .activity-item:focus-visible,
+.progress-page .dashboard-button:focus-visible {
+    outline: 2px solid #287b50;
+
+    outline-offset: 3px;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   SMALL DESKTOP
+======================================== */
+
+@media (max-width: 1250px) {
+
+    .progress-page .content {
+        padding: 28px;
+    }
+
+    .progress-page .stats-grid,
+    .progress-page .progress-grid {
+        gap: 18px;
+    }
+
+    .progress-page .stat-card {
+        padding: 18px;
+
+        gap: 12px;
+    }
+
+    .progress-page .stat-number {
+        font-size: 30px;
+    }
+
+    .progress-page .goal-card,
+    .progress-page .activity-card {
+        padding: 20px;
+    }
+
+    .progress-page .goal-card {
+        gap: 18px;
+    }
+
+    .progress-page .goal-percentage {
+        font-size: 36px;
+    }
+
+    .progress-page .activity-item {
+        gap: 8px;
+
+        padding: 10px;
+    }
+
+    .progress-page .goal-task-item {
+        padding: 12px;
+
+        font-size: 12px;
+    }
+
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   TABLET
+======================================== */
+
+@media (max-width: 1100px) {
+
+    .progress-page .progress-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .progress-page .goal-card,
+    .progress-page .activity-card {
+        height: auto;
+    }
+
+    .progress-page .goal-card {
+        gap: 20px;
+    }
+
+    .progress-page .motivation {
+        margin-top: 0;
+    }
+
+    .progress-page .stat-card {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+    .progress-page .stat-card .icon-box {
+        width: 44px;
+
+        height: 44px;
+
+        font-size: 19px;
+    }
+
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   SMALL TABLET
+======================================== */
+
+@media (max-width: 768px) {
+
+    .progress-page .content {
+        padding: 24px;
+    }
+
+    .progress-page .stats-grid {
+        grid-template-columns: 1fr;
+
+        gap: 14px;
+    }
+
+    .progress-page .stat-card {
+        flex-direction: row;
+
+        align-items: center;
+
+        min-height: 95px;
+    }
+
+    .progress-page .heading h1 {
+        font-size: 30px;
+    }
+
+    .progress-page .goal-percentage {
+        font-size: 32px;
+    }
+
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   MOBILE
+======================================== */
+
+@media (max-width: 480px) {
+
+    .progress-page .content {
+        padding: 18px;
+    }
+
+    .progress-page .goal-card,
+    .progress-page .activity-card {
+        padding: 18px;
+
+        border-radius: 20px;
+    }
+
+    .progress-page .goal-card {
+        gap: 18px;
+    }
+
+    .progress-page .goal-header h2,
+    .progress-page .activity-header h2 {
+        font-size: 20px;
+    }
+
+    .progress-page .goal-percentage {
+        font-size: 30px;
+    }
+
+    .progress-page .goal-task-summary {
+        grid-template-columns: 1fr;
+
+        gap: 10px;
+    }
+
+    .progress-page .goal-task-item {
+        min-height: 44px;
+    }
+
+    .progress-page .motivation {
+        padding: 12px;
+
+        gap: 10px;
+    }
+
+    .progress-page .motivation h3 {
+        font-size: 14px;
+    }
+
+    .progress-page .motivation p {
+        font-size: 12px;
+    }
+
+    .progress-page .activity-item {
+        grid-template-columns:
+            30px
+            minmax(0, 1fr);
+
+        gap: 10px;
+    }
+
+    .progress-page .activity-icon {
+        width: 30px;
+
+        height: 30px;
+    }
+
+    .progress-page .activity-status {
+        grid-column: 2;
+
+        justify-self: start;
+    }
+
+}
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .progress-page .goal-bar > span::after {
+        animation: none;
+    }
+
+    .progress-page .stat-card,
+    .progress-page .activity-item,
+    .progress-page .dashboard-button,
+    .progress-page .goal-task-item,
+    .progress-page .goal-bar > span {
+        transition: none;
+    }
+
+    .progress-page .stat-card:hover,
+    .progress-page .dashboard-button:hover,
+    .progress-page .goal-task-item:hover {
+        transform: none;
+    }
+
+}

@@ -1,0 +1,2315 @@
+@import url("subjects.css");
+
+/* ==========================================
+   CSU STUDYTRACK
+   LIQUID GLASS ACCOUNT PAGES
+========================================== */
+
+/* ==========================================
+   PAGE CONTENT
+========================================== */
+
+.account-page .content {
+    padding: 32px 40px;
+}
+
+.account-page .account-heading {
+    margin-bottom: 28px;
+}
+
+.account-page .account-heading h1 {
+    font-size: 36px;
+    font-weight: 750;
+
+    color: #173e2e;
+
+    margin: 8px 0;
+}
+
+.account-page .account-heading p {
+    font-size: 14px;
+    line-height: 1.6;
+
+    color: #587568;
+}
+
+/* ==========================================
+   ACCOUNT GRID
+========================================== */
+
+.account-page .account-container {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 0.85fr)
+        minmax(0, 1.35fr);
+
+    gap: 24px;
+
+    width: 100%;
+
+    align-items: stretch;
+}
+
+/* ==========================================
+   LIQUID GLASS CARDS
+========================================== */
+
+.account-page .account-card,
+.account-page .account-information,
+.account-page .account-form-card {
+    position: relative;
+
+    min-width: 0;
+
+    margin: 0;
+
+    background: linear-gradient(
+        145deg,
+        #ffffffb0,
+        #ffffff35
+    );
+
+    backdrop-filter: blur(25px) saturate(160%);
+
+    -webkit-backdrop-filter:
+        blur(25px) saturate(160%);
+
+    border: 1px solid #ffffffb0;
+
+    border-radius: 24px;
+
+    box-shadow:
+        0 12px 35px #173e2e12,
+        inset 0 1px 3px #ffffff;
+
+    box-sizing: border-box;
+}
+
+/* ==========================================
+   PROFILE IDENTITY CARD
+========================================== */
+
+.account-page .account-card {
+    display: flex;
+
+    flex-direction: column;
+
+    padding: 0;
+
+    overflow: hidden;
+}
+
+/* ==========================================
+   PROFILE COVER
+========================================== */
+
+.account-page .account-cover {
+    position: relative;
+
+    width: 100%;
+
+    height: 150px;
+
+    flex-shrink: 0;
+
+    background:
+        radial-gradient(
+            ellipse at top right,
+            #f9c46b50,
+            transparent 65%
+        ),
+        linear-gradient(
+            135deg,
+            #4d876b,
+            #287b50,
+            #173e2e
+        );
+
+    overflow: hidden;
+
+    isolation: isolate;
+}
+
+/* ==========================================
+   COVER GLASS DECORATIONS
+========================================== */
+
+.account-page .cover-orb {
+    position: absolute;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        145deg,
+        #ffffff20,
+        #ffffff03
+    );
+
+    border: 1px solid #ffffff30;
+
+    pointer-events: none;
+}
+
+.account-page .cover-orb-one {
+    width: 200px;
+    height: 200px;
+
+    top: -100px;
+    right: -50px;
+}
+
+.account-page .cover-orb-two {
+    width: 140px;
+    height: 140px;
+
+    bottom: -80px;
+    left: -30px;
+}
+
+/* ==========================================
+   COVER BRAND
+========================================== */
+
+.account-page .cover-brand {
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: 8px;
+
+    padding: 20px;
+
+    z-index: 1;
+}
+
+.account-page .cover-brand img {
+    width: 30px;
+    height: 30px;
+
+    object-fit: contain;
+}
+
+.account-page .cover-brand span {
+    font-size: 10px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+
+    color: #e6f2e9;
+}
+
+/* ==========================================
+   PROFILE CARD BODY
+========================================== */
+
+.account-page .account-body {
+    position: relative;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    flex: 1;
+
+    padding: 0 24px 26px;
+}
+
+/* ==========================================
+   PROFILE AVATAR
+========================================== */
+
+.account-page .account-avatar {
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 94px;
+    height: 94px;
+
+    margin-top: -47px;
+    margin-bottom: 18px;
+
+    background: linear-gradient(
+        145deg,
+        #e6fff0,
+        #91c6a9
+    );
+
+    border: 5px solid #edf6ef;
+
+    border-radius: 50%;
+
+    color: #173e2e;
+
+    font-size: 38px;
+
+    font-weight: 800;
+
+    box-shadow:
+        0 8px 20px #173e2e20,
+        inset 0 2px 4px #ffffff80;
+
+    z-index: 2;
+
+    transition: transform 0.3s ease;
+}
+
+.account-page .account-avatar:hover {
+    transform: scale(1.05);
+}
+
+/* ==========================================
+   PROFILE IDENTITY
+========================================== */
+
+.account-page .account-identity {
+    width: 100%;
+
+    text-align: center;
+}
+
+.account-page .account-identity h2 {
+    font-size: 24px;
+
+    font-weight: 750;
+
+    line-height: 1.3;
+
+    color: #173e2e;
+
+    margin: 0 0 6px;
+
+    overflow-wrap: anywhere;
+}
+
+.account-page .account-identity p {
+    font-size: 14px;
+
+    color: #587568;
+
+    margin: 0 0 14px;
+
+    overflow-wrap: anywhere;
+}
+
+/* ==========================================
+   STUDENT ACCOUNT BADGE
+========================================== */
+
+.account-page .account-role {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    padding: 8px 14px;
+
+    background: linear-gradient(
+        145deg,
+        #fff1bc,
+        #f6d18a
+    );
+
+    border: 1px solid #ffffff90;
+
+    border-radius: 30px;
+
+    color: #946419;
+
+    font-size: 12px;
+
+    font-weight: 700;
+}
+
+/* ==========================================
+   DIVIDER
+========================================== */
+
+.account-page .account-divider {
+    width: 100%;
+
+    height: 1px;
+
+    flex-shrink: 0;
+
+    margin: 24px 0;
+
+    background: #173e2e15;
+}
+
+/* ==========================================
+   MEMBER SINCE
+========================================== */
+
+.account-page .account-member {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    width: 100%;
+
+    margin-bottom: 24px;
+
+    color: #287b50;
+}
+
+.account-page .account-member > i {
+    font-size: 22px;
+}
+
+.account-page .account-member small {
+    display: block;
+
+    font-size: 11px;
+
+    color: #587568;
+
+    margin-bottom: 4px;
+}
+
+.account-page .account-member p {
+    font-size: 14px;
+
+    font-weight: 700;
+
+    color: #173e2e;
+
+    margin: 0;
+}
+
+/* ==========================================
+   PERSONAL INFORMATION CARD
+========================================== */
+
+.account-page .account-information {
+    display: flex;
+
+    flex-direction: column;
+
+    padding: 28px;
+}
+
+/* ==========================================
+   INFORMATION HEADER
+========================================== */
+
+.account-page .information-header {
+    display: flex;
+
+    align-items: flex-start;
+
+    justify-content: space-between;
+
+    gap: 16px;
+
+    margin-bottom: 24px;
+}
+
+.account-page .information-header .eyebrow {
+    font-size: 11px;
+
+    font-weight: 750;
+
+    letter-spacing: 1.5px;
+
+    color: #287b50;
+
+    margin-bottom: 6px;
+}
+
+.account-page .information-header h2 {
+    font-size: 24px;
+
+    font-weight: 750;
+
+    line-height: 1.3;
+
+    color: #173e2e;
+
+    margin: 0 0 7px;
+}
+
+.account-page .information-header p {
+    font-size: 13px;
+
+    line-height: 1.5;
+
+    color: #587568;
+
+    margin: 0;
+}
+
+/* ==========================================
+   INFORMATION HEADER ICON
+========================================== */
+
+.account-page .information-icon {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 48px;
+    height: 48px;
+
+    flex-shrink: 0;
+
+    background: linear-gradient(
+        145deg,
+        #e6fff0,
+        #91c6a9
+    );
+
+    color: #287b50;
+
+    border-radius: 15px;
+
+    font-size: 22px;
+
+    box-shadow:
+        inset 0 2px 4px #ffffff80;
+}
+
+/* ==========================================
+   ACCOUNT DETAIL ROWS
+========================================== */
+
+.account-page .account-detail {
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    min-width: 0;
+
+    padding: 13px 15px;
+
+    margin-bottom: 12px;
+
+    background: linear-gradient(
+        145deg,
+        #ffffff70,
+        #ffffff20
+    );
+
+    border: 1px solid #ffffff90;
+
+    border-radius: 14px;
+
+    transition:
+        background 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.account-page .account-detail:hover {
+    background: #ffffff90;
+
+    border-color: #ffffff;
+}
+
+/* ==========================================
+   ACCOUNT DETAIL ICONS
+========================================== */
+
+.account-page .account-icon {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 42px;
+
+    flex-shrink: 0;
+
+    background: linear-gradient(
+        145deg,
+        #e6fff0,
+        #a5d4b6
+    );
+
+    border-radius: 12px;
+
+    color: #287b50;
+
+    font-size: 17px;
+
+    box-shadow:
+        inset 0 1px 3px #ffffff80;
+}
+
+/* ==========================================
+   ACCOUNT DETAIL TEXT
+========================================== */
+
+.account-page .detail-text {
+    min-width: 0;
+}
+
+.account-page .detail-text small {
+    display: block;
+
+    font-size: 11px;
+
+    font-weight: 500;
+
+    color: #587568;
+
+    margin-bottom: 5px;
+}
+
+.account-page .detail-text h3 {
+    font-size: 14px;
+
+    font-weight: 700;
+
+    line-height: 1.5;
+
+    color: #173e2e;
+
+    margin: 0;
+
+    overflow-wrap: anywhere;
+}
+
+.account-page .account-information
+.account-divider {
+    margin: 10px 0 20px;
+}
+
+/* ==========================================
+   ACCOUNT SECURITY
+========================================== */
+
+.account-page .account-security {
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    padding: 15px;
+
+    margin-bottom: 16px;
+
+    background: linear-gradient(
+        145deg,
+        #fff5d590,
+        #f5d18a50
+    );
+
+    border: 1px solid #ffffff90;
+
+    border-radius: 14px;
+}
+
+.account-page .security-icon {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 42px;
+
+    flex-shrink: 0;
+
+    background: linear-gradient(
+        145deg,
+        #fff1bc,
+        #f6c35d
+    );
+
+    border-radius: 12px;
+
+    color: #946419;
+
+    font-size: 19px;
+}
+
+.account-page .security-text {
+    min-width: 0;
+}
+
+.account-page .security-text h3 {
+    font-size: 14px;
+
+    font-weight: 750;
+
+    color: #173e2e;
+
+    margin: 0 0 5px;
+}
+
+.account-page .security-text p {
+    font-size: 12px;
+
+    line-height: 1.6;
+
+    color: #587568;
+
+    margin: 0;
+}
+
+/* ==========================================
+   ACCOUNT ACTIONS
+========================================== */
+
+.account-page .account-actions {
+    display: flex;
+
+    gap: 12px;
+
+    width: 100%;
+
+    margin-top: auto;
+}
+
+/* ==========================================
+   ACCOUNT BUTTONS
+========================================== */
+
+.account-page .account-button {
+    position: relative;
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    width: 100%;
+
+    min-height: 46px;
+
+    padding: 12px 18px;
+
+    border: 1px solid #ffffff90;
+
+    border-radius: 13px;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    line-height: 1.5;
+
+    text-decoration: none;
+
+    overflow: hidden;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        background 0.25s ease;
+}
+
+/* PRIMARY BUTTON */
+
+.account-page .account-button.primary {
+    background: linear-gradient(
+        135deg,
+        #4b966c,
+        #287b50,
+        #205a3d
+    );
+
+    color: #ffffff;
+
+    box-shadow:
+        0 6px 18px #173e2e20,
+        inset 0 2px 3px #ffffff40;
+}
+
+.account-page .account-body
+.account-button.primary {
+    margin-top: auto;
+}
+
+/* SECONDARY BUTTON */
+
+.account-page .account-button.secondary {
+    background: linear-gradient(
+        145deg,
+        #ffffff90,
+        #ffffff30
+    );
+
+    color: #173e2e;
+
+    box-shadow:
+        inset 0 1px 3px #ffffff80;
+}
+
+/* BUTTON SHINE */
+
+.account-page .account-button::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: -100%;
+
+    width: 60%;
+    height: 100%;
+
+    background: linear-gradient(
+        110deg,
+        transparent,
+        #ffffff50,
+        transparent
+    );
+
+    transform: skewX(-25deg);
+
+    transition: left 0.65s ease;
+
+    pointer-events: none;
+}
+
+.account-page .account-button:hover::before {
+    left: 150%;
+}
+
+.account-page .account-button:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 20px #173e2e20;
+}
+
+.account-page .account-button.secondary:hover {
+    background: #ffffffb0;
+}
+
+.account-page .account-button:active {
+    transform: scale(0.98);
+}
+
+/* ==========================================
+   ACCOUNT FORM CARD
+   FOR EDIT PROFILE AND CHANGE PASSWORD
+========================================== */
+
+.account-page .account-form-container {
+    width: 100%;
+
+    max-width: 720px;
+
+    margin: 0 auto;
+}
+
+.account-page .account-form-card {
+    padding: 32px;
+}
+
+.account-page .account-form {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+.account-page .account-form .form-group {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+    margin: 0;
+}
+
+.account-page .account-form label {
+    font-size: 13px;
+
+    font-weight: 700;
+
+    color: #173e2e;
+}
+
+.account-page .account-form input:not([type="hidden"]) {
+    width: 100%;
+
+    min-height: 48px;
+
+    padding: 13px 16px;
+
+    background: #ffffff80;
+
+    border: 1px solid #ffffffb0;
+
+    border-radius: 12px;
+
+    color: #173e2e;
+
+    font-size: 14px;
+
+    outline: none;
+
+    transition:
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.account-page .account-form input:focus {
+    border-color: #78b394;
+
+    box-shadow:
+        0 0 0 4px #287b5015;
+}
+
+.account-page .account-form input::placeholder {
+    color: #789286;
+}
+
+.account-page .account-form .helper-text {
+    font-size: 12px;
+
+    line-height: 1.5;
+
+    color: #587568;
+}
+
+.account-page .account-form .form-actions {
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 12px;
+
+    margin-top: 8px;
+}
+
+.account-page .account-form
+.form-actions .account-button {
+    width: auto;
+
+    min-width: 130px;
+}
+
+/* ==========================================
+   SUCCESS AND ERROR MESSAGES
+========================================== */
+
+.account-page .account-alert {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 10px;
+
+    padding: 14px 18px;
+
+    margin-bottom: 24px;
+
+    border-radius: 13px;
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+    line-height: 1.6;
+}
+
+.account-page .account-alert i {
+    margin-top: 3px;
+}
+
+.account-page .account-alert.success {
+    background: linear-gradient(
+        145deg,
+        #e6fff0,
+        #a8d6b880
+    );
+
+    border: 1px solid #91c6a9;
+
+    color: #246b45;
+}
+
+.account-page .account-alert.error {
+    background: linear-gradient(
+        145deg,
+        #ffe6e6,
+        #ffd4d480
+    );
+
+    border: 1px solid #e5aaaa;
+
+    color: #a23d3d;
+}
+
+/* ==========================================
+   ACTIVE PROFILE DROPDOWN ITEM
+========================================== */
+
+.account-page .profile-dropdown a.active {
+    background: #287b5015;
+
+    color: #287b50;
+
+    font-weight: 700;
+}
+
+/* ==========================================
+   KEYBOARD ACCESSIBILITY
+========================================== */
+
+.account-page .account-button:focus-visible {
+    outline: 2px solid #287b50;
+
+    outline-offset: 3px;
+}
+
+/* ==========================================
+   RESPONSIVE — SMALL DESKTOP
+========================================== */
+
+@media (max-width: 1250px) {
+
+    .account-page .content {
+        padding: 28px;
+    }
+
+    .account-page .account-container {
+        gap: 18px;
+    }
+
+    .account-page .account-information {
+        padding: 22px;
+    }
+
+    .account-page .account-body {
+        padding: 0 20px 22px;
+    }
+
+    .account-page .account-identity h2 {
+        font-size: 21px;
+    }
+
+    .account-page .information-header h2 {
+        font-size: 21px;
+    }
+
+}
+
+/* ==========================================
+   RESPONSIVE — TABLET
+========================================== */
+
+@media (max-width: 1100px) {
+
+    .account-page .account-container {
+        grid-template-columns: 1fr;
+    }
+
+    .account-page .account-cover {
+        height: 170px;
+    }
+
+    .account-page .account-card {
+        width: 100%;
+    }
+
+    .account-page .account-body {
+        padding: 0 26px 26px;
+    }
+
+    .account-page .account-body
+    .account-button.primary {
+        max-width: 350px;
+    }
+
+    .account-page .account-information {
+        padding: 26px;
+    }
+
+}
+
+/* ==========================================
+   RESPONSIVE — SMALL TABLET
+========================================== */
+
+@media (max-width: 768px) {
+
+    .account-page .content {
+        padding: 24px;
+    }
+
+    .account-page .account-heading h1 {
+        font-size: 30px;
+    }
+
+    .account-page .account-form-card {
+        padding: 24px;
+    }
+
+}
+
+/* ==========================================
+   RESPONSIVE — MOBILE
+========================================== */
+
+@media (max-width: 480px) {
+
+    .account-page .content {
+        padding: 18px;
+    }
+
+    .account-page .account-container {
+        gap: 18px;
+    }
+
+    .account-page .account-card,
+    .account-page .account-information,
+    .account-page .account-form-card {
+        border-radius: 20px;
+    }
+
+    .account-page .account-cover {
+        height: 130px;
+    }
+
+    .account-page .account-avatar {
+        width: 82px;
+        height: 82px;
+
+        margin-top: -41px;
+
+        font-size: 32px;
+    }
+
+    .account-page .account-body {
+        padding: 0 18px 20px;
+    }
+
+    .account-page .account-information {
+        padding: 18px;
+    }
+
+    .account-page .information-header h2 {
+        font-size: 20px;
+    }
+
+    .account-page .information-icon {
+        width: 40px;
+        height: 40px;
+
+        font-size: 18px;
+    }
+
+    .account-page .account-detail {
+        gap: 10px;
+
+        padding: 12px;
+    }
+
+    .account-page .account-icon {
+        width: 36px;
+        height: 36px;
+
+        font-size: 15px;
+    }
+
+    .account-page .detail-text h3 {
+        font-size: 13px;
+    }
+
+    .account-page .account-form-card {
+        padding: 20px;
+    }
+
+    .account-page .account-form .form-actions {
+        flex-direction: column;
+    }
+
+    .account-page .account-form
+    .form-actions .account-button {
+        width: 100%;
+    }
+
+}
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .account-page .account-avatar,
+    .account-page .account-button,
+    .account-page .account-button::before,
+    .account-page .account-detail {
+        transition: none;
+    }
+
+    .account-page .account-avatar:hover,
+    .account-page .account-button:hover {
+        transform: none;
+    }
+
+}
+/* ==========================================
+   EDIT PROFILE AND ACCOUNT SETTINGS
+========================================== */
+
+/* BACK TO PROFILE LINK */
+
+.account-page .account-back-link {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 9px;
+
+    padding: 10px 15px;
+
+    margin-bottom: 24px;
+
+    background: linear-gradient(
+        145deg,
+        #ffffff70,
+        #ffffff25
+    );
+
+    border: 1px solid #ffffff90;
+
+    border-radius: 11px;
+
+    color: #287b50;
+
+    font-size: 13px;
+    font-weight: 650;
+
+    text-decoration: none;
+
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease;
+}
+
+.account-page .account-back-link:hover {
+    background: #ffffffb0;
+
+    transform: translateX(-3px);
+}
+
+/* ==========================================
+   CENTERED PAGE HEADING
+========================================== */
+
+.account-page .account-heading.centered {
+    text-align: center;
+
+    margin: 0 auto 28px;
+}
+
+.account-page .account-heading.centered h1 {
+    margin: 10px 0;
+}
+
+/* ==========================================
+   FORM CONTAINER
+========================================== */
+
+.account-page .account-form-container {
+    width: 100%;
+
+    max-width: 680px;
+
+    margin: 0 auto;
+}
+
+.account-page .account-form-card {
+    width: 100%;
+
+    padding: 30px;
+
+    margin: 0;
+}
+
+/* ==========================================
+   FORM HEADER
+========================================== */
+
+.account-page .account-form-heading {
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+
+    padding-bottom: 22px;
+
+    margin-bottom: 24px;
+
+    border-bottom: 1px solid #173e2e15;
+}
+
+.account-page .form-heading-icon {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 54px;
+    height: 54px;
+
+    flex-shrink: 0;
+
+    background: linear-gradient(
+        145deg,
+        #e6fff0,
+        #91c6a9
+    );
+
+    border: 1px solid #ffffff90;
+
+    border-radius: 16px;
+
+    color: #287b50;
+
+    font-size: 23px;
+
+    box-shadow:
+        inset 0 2px 4px #ffffff80;
+}
+
+.account-page .account-form-heading h2 {
+    font-size: 23px;
+
+    font-weight: 750;
+
+    color: #173e2e;
+
+    margin: 0 0 6px;
+}
+
+.account-page .account-form-heading p {
+    font-size: 13px;
+
+    line-height: 1.6;
+
+    color: #587568;
+
+    margin: 0;
+}
+
+/* ==========================================
+   ACCOUNT PREVIEW
+========================================== */
+
+.account-page .edit-account-preview {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 18px;
+
+    margin-bottom: 26px;
+
+    background: linear-gradient(
+        145deg,
+        #ffffff80,
+        #b4ddc550
+    );
+
+    border: 1px solid #ffffffb0;
+
+    border-radius: 17px;
+
+    box-shadow:
+        inset 0 1px 3px #ffffff80;
+}
+
+/* ACCOUNT PREVIEW AVATAR */
+
+.account-page .edit-account-avatar {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 58px;
+    height: 58px;
+
+    flex-shrink: 0;
+
+    background: linear-gradient(
+        145deg,
+        #e6fff0,
+        #91c6a9
+    );
+
+    border: 3px solid #ffffffb0;
+
+    border-radius: 50%;
+
+    color: #173e2e;
+
+    font-size: 25px;
+
+    font-weight: 800;
+
+    box-shadow:
+        0 5px 12px #173e2e15,
+        inset 0 1px 3px #ffffff80;
+}
+
+/* ACCOUNT PREVIEW TEXT */
+
+.account-page .edit-account-identity {
+    flex: 1;
+
+    min-width: 0;
+}
+
+.account-page .edit-account-identity h3 {
+    font-size: 16px;
+
+    font-weight: 750;
+
+    color: #173e2e;
+
+    margin: 0 0 5px;
+
+    overflow-wrap: anywhere;
+}
+
+.account-page .edit-account-identity p {
+    font-size: 12px;
+
+    color: #587568;
+
+    margin: 0;
+}
+
+/* STUDENT BADGE */
+
+.account-page .edit-account-badge {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    padding: 8px 12px;
+
+    background: linear-gradient(
+        145deg,
+        #fff1bc,
+        #f6d18a
+    );
+
+    border: 1px solid #ffffff90;
+
+    border-radius: 30px;
+
+    color: #946419;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+}
+
+/* ==========================================
+   ACCOUNT FORM SPACING
+========================================== */
+
+.account-page .account-form {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 22px;
+}
+
+.account-page .account-form .form-group {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 9px;
+
+    width: 100%;
+
+    margin: 0;
+}
+
+.account-page .account-form label {
+    display: block;
+
+    font-size: 14px;
+
+    font-weight: 650;
+
+    color: #173e2e;
+}
+
+/* ==========================================
+   INPUT WRAPPER
+========================================== */
+
+.account-page .account-input-wrapper {
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    width: 100%;
+}
+
+/* INPUT ICON */
+
+.account-page .account-input-wrapper > i {
+    position: absolute;
+
+    top: 50%;
+    left: 17px;
+
+    transform: translateY(-50%);
+
+    font-size: 16px;
+
+    color: #587568;
+
+    pointer-events: none;
+
+    z-index: 1;
+
+    transition: color 0.25s ease;
+}
+
+/* INPUT FIELD */
+
+.account-page .account-form
+.account-input-wrapper input {
+    width: 100%;
+
+    min-width: 0;
+    min-height: 52px;
+
+    padding: 14px 16px 14px 46px;
+
+    margin: 0;
+
+    background: linear-gradient(
+        145deg,
+        #ffffffa0,
+        #ffffff40
+    );
+
+    border: 1px solid #ffffffd0;
+
+    border-radius: 13px;
+
+    color: #173e2e;
+
+    font-size: 14px;
+
+    outline: none;
+
+    box-shadow:
+        inset 0 2px 5px #173e2e08;
+
+    transition:
+        border-color 0.25s ease,
+        background 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.account-page .account-form
+.account-input-wrapper input:hover {
+    background: #ffffffb0;
+}
+
+.account-page .account-form
+.account-input-wrapper input:focus {
+    background: #ffffffd0;
+
+    border-color: #78b394;
+
+    box-shadow:
+        0 0 0 4px #287b5015,
+        inset 0 1px 3px #ffffff;
+}
+
+.account-page .account-input-wrapper:focus-within > i {
+    color: #287b50;
+}
+
+/* HELPER TEXT */
+
+.account-page .account-form .helper-text {
+    font-size: 12px;
+
+    line-height: 1.5;
+
+    color: #587568;
+
+    margin: 0 2px;
+}
+
+/* ==========================================
+   ACCOUNT INFORMATION NOTICE
+========================================== */
+
+.account-page .account-notice {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 14px;
+
+    padding: 16px;
+
+    background: linear-gradient(
+        145deg,
+        #fff5d590,
+        #f5d18a50
+    );
+
+    border: 1px solid #ffffffb0;
+
+    border-radius: 15px;
+
+    box-shadow:
+        inset 0 1px 3px #ffffff60;
+}
+
+.account-page .notice-icon {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 38px;
+    height: 38px;
+
+    flex-shrink: 0;
+
+    background: linear-gradient(
+        145deg,
+        #fff1bc,
+        #f6c35d
+    );
+
+    border-radius: 11px;
+
+    color: #946419;
+
+    font-size: 17px;
+}
+
+.account-page .account-notice h3 {
+    font-size: 14px;
+
+    font-weight: 750;
+
+    color: #173e2e;
+
+    margin: 0 0 6px;
+}
+
+.account-page .account-notice p {
+    font-size: 12px;
+
+    line-height: 1.7;
+
+    color: #587568;
+
+    margin: 0;
+}
+
+/* ==========================================
+   FORM ACTIONS
+========================================== */
+
+.account-page .account-form .form-actions {
+    display: flex;
+
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: 12px;
+
+    padding-top: 22px;
+
+    margin-top: 2px;
+
+    border-top: 1px solid #173e2e15;
+}
+
+.account-page .account-form
+.form-actions .account-button {
+    width: auto;
+
+    min-width: 130px;
+
+    min-height: 46px;
+}
+
+.account-page .account-form
+.form-actions .account-button.primary {
+    min-width: 170px;
+}
+
+/* ==========================================
+   RESPONSIVE — TABLET
+========================================== */
+
+@media (max-width: 768px) {
+
+    .account-page .account-form-card {
+        padding: 24px;
+    }
+
+    .account-page .account-form-heading h2 {
+        font-size: 21px;
+    }
+
+    .account-page .account-form-container {
+        max-width: 100%;
+    }
+
+}
+
+/* ==========================================
+   RESPONSIVE — MOBILE
+========================================== */
+
+@media (max-width: 480px) {
+
+    .account-page .account-form-card {
+        padding: 20px;
+    }
+
+    .account-page .account-back-link {
+        margin-bottom: 20px;
+    }
+
+    .account-page .account-form-heading {
+        gap: 12px;
+
+        margin-bottom: 20px;
+    }
+
+    .account-page .form-heading-icon {
+        width: 44px;
+        height: 44px;
+
+        font-size: 19px;
+    }
+
+    .account-page .account-form-heading h2 {
+        font-size: 19px;
+    }
+
+    .account-page .account-form-heading p {
+        font-size: 12px;
+    }
+
+    .account-page .edit-account-preview {
+        flex-wrap: wrap;
+
+        padding: 14px;
+
+        gap: 12px;
+    }
+
+    .account-page .edit-account-avatar {
+        width: 48px;
+        height: 48px;
+
+        font-size: 21px;
+    }
+
+    .account-page .edit-account-identity h3 {
+        font-size: 14px;
+    }
+
+    .account-page .edit-account-badge {
+        margin-left: 60px;
+    }
+
+    .account-page .account-form {
+        gap: 18px;
+    }
+
+    .account-page .account-notice {
+        padding: 12px;
+
+        gap: 10px;
+    }
+
+    .account-page .account-form .form-actions {
+        flex-direction: column;
+    }
+
+    .account-page .account-form
+    .form-actions .account-button {
+        width: 100%;
+    }
+
+}
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .account-page .account-back-link,
+    .account-page .account-input-wrapper input {
+        transition: none;
+    }
+
+    .account-page .account-back-link:hover {
+        transform: none;
+    }
+
+}
+/* ==========================================
+   CHANGE PASSWORD PAGE
+   CSU STUDYTRACK LIQUID GLASS
+========================================== */
+
+.change-password-page .account-form-container {
+    width: 100%;
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+/* ==========================================
+   PASSWORD INPUT FIELD
+========================================== */
+
+.change-password-page .password-field {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+}
+
+.change-password-page .account-form
+.password-field input {
+    width: 100%;
+
+    min-height: 52px;
+
+    padding: 14px 52px 14px 46px;
+}
+
+/* ==========================================
+   SHOW AND HIDE PASSWORD BUTTON
+========================================== */
+
+.change-password-page .password-toggle {
+    position: absolute;
+
+    top: 50%;
+    right: 10px;
+
+    transform: translateY(-50%);
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 34px;
+    height: 34px;
+
+    padding: 0;
+    margin: 0;
+
+    background: transparent;
+
+    border: 0;
+    border-radius: 9px;
+
+    color: #587568;
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease;
+}
+
+.change-password-page .password-toggle:hover {
+    background: #287b5015;
+
+    color: #287b50;
+}
+
+.change-password-page .password-toggle:focus-visible {
+    outline: 2px solid #287b50;
+
+    outline-offset: 2px;
+}
+
+/* ==========================================
+   PASSWORD STRENGTH
+========================================== */
+
+.change-password-page .password-strength {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+    margin-top: 4px;
+}
+
+.change-password-page .password-strength[hidden] {
+    display: none;
+}
+
+.change-password-page .strength-header {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    font-size: 11px;
+
+    color: #587568;
+}
+
+.change-password-page .strength-header strong {
+    font-size: 11px;
+
+    font-weight: 750;
+}
+
+/* STRENGTH TRACK */
+
+.change-password-page .strength-track {
+    position: relative;
+
+    width: 100%;
+    height: 7px;
+
+    background: #173e2e12;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    box-shadow:
+        inset 0 1px 3px #173e2e10;
+}
+
+/* STRENGTH FILL */
+
+.change-password-page .strength-fill {
+    width: 0;
+    height: 100%;
+
+    border-radius: 20px;
+
+    transition:
+        width 0.35s ease,
+        background 0.35s ease;
+}
+
+/* WEAK */
+
+.change-password-page
+.password-strength[data-level="weak"] .strength-fill {
+    background: linear-gradient(
+        90deg,
+        #e88c8c,
+        #c95050
+    );
+}
+
+.change-password-page
+.password-strength[data-level="weak"] strong {
+    color: #b44242;
+}
+
+/* FAIR */
+
+.change-password-page
+.password-strength[data-level="fair"] .strength-fill {
+    background: linear-gradient(
+        90deg,
+        #f9d77e,
+        #e5a43b
+    );
+}
+
+.change-password-page
+.password-strength[data-level="fair"] strong {
+    color: #946419;
+}
+
+/* GOOD */
+
+.change-password-page
+.password-strength[data-level="good"] .strength-fill {
+    background: linear-gradient(
+        90deg,
+        #a6d6a1,
+        #5b9f6b
+    );
+}
+
+.change-password-page
+.password-strength[data-level="good"] strong {
+    color: #36794c;
+}
+
+/* STRONG */
+
+.change-password-page
+.password-strength[data-level="strong"] .strength-fill {
+    background: linear-gradient(
+        90deg,
+        #83c99e,
+        #287b50
+    );
+}
+
+.change-password-page
+.password-strength[data-level="strong"] strong {
+    color: #287b50;
+}
+
+/* ==========================================
+   PASSWORD MATCH MESSAGE
+========================================== */
+
+.change-password-page .password-match {
+    display: block;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    line-height: 1.5;
+
+    margin: 0 2px;
+}
+
+.change-password-page .password-match:empty {
+    display: none;
+}
+
+.change-password-page .password-match.matched {
+    color: #287b50;
+}
+
+.change-password-page .password-match.unmatched {
+    color: #b44242;
+}
+
+/* ==========================================
+   PASSWORD REQUIREMENTS NOTICE
+========================================== */
+
+.change-password-page .password-notice {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 14px;
+
+    padding: 18px;
+
+    background: linear-gradient(
+        145deg,
+        #fff5d590,
+        #f5d18a50
+    );
+
+    border: 1px solid #ffffffb0;
+
+    border-radius: 15px;
+
+    box-shadow:
+        inset 0 1px 3px #ffffff60;
+}
+
+.change-password-page .password-requirements {
+    flex: 1;
+
+    min-width: 0;
+}
+
+.change-password-page .password-requirements h3 {
+    font-size: 14px;
+
+    font-weight: 750;
+
+    color: #173e2e;
+
+    margin-bottom: 6px;
+}
+
+.change-password-page .password-requirements p {
+    font-size: 12px;
+
+    line-height: 1.6;
+
+    color: #587568;
+}
+
+/* ==========================================
+   REQUIREMENT CHECKLIST
+========================================== */
+
+.change-password-page .requirement-list {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+
+    padding: 0;
+
+    margin: 14px 0 0;
+
+    list-style: none;
+}
+
+.change-password-page .requirement-list li {
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    font-size: 12px;
+
+    font-weight: 500;
+
+    line-height: 1.5;
+
+    color: #587568;
+
+    transition: color 0.25s ease;
+}
+
+.change-password-page .requirement-list li i {
+    width: 15px;
+
+    flex-shrink: 0;
+
+    font-size: 13px;
+
+    color: #946419;
+}
+
+/* COMPLETED REQUIREMENT */
+
+.change-password-page .requirement-list li.valid {
+    color: #287b50;
+
+    font-weight: 650;
+}
+
+.change-password-page .requirement-list li.valid i {
+    color: #287b50;
+}
+
+/* ==========================================
+   UPDATE PASSWORD BUTTON
+========================================== */
+
+.change-password-page .account-form
+.form-actions .account-button.primary {
+    min-width: 190px;
+}
+
+/* ==========================================
+   RESPONSIVE — MOBILE
+========================================== */
+
+@media (max-width: 480px) {
+
+    .change-password-page .password-notice {
+        padding: 14px;
+
+        gap: 10px;
+    }
+
+    .change-password-page .requirement-list {
+        gap: 8px;
+    }
+
+    .change-password-page .requirement-list li {
+        font-size: 11px;
+    }
+
+    .change-password-page .account-form
+    .password-field input {
+        font-size: 13px;
+
+        padding-right: 48px;
+    }
+
+    .change-password-page .password-toggle {
+        right: 7px;
+    }
+
+    .change-password-page .account-form
+    .form-actions .account-button {
+        width: 100%;
+
+        min-width: 0;
+    }
+
+}
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .change-password-page .strength-fill,
+    .change-password-page .password-toggle,
+    .change-password-page .requirement-list li {
+        transition: none;
+    }
+
+}
+
+
+/* ==========================================
+   LIQUID GLASS WEEKLY GOAL
+========================================== */
+
+.sidebar .weekly-goal {
+    margin-top: auto;
+    padding: 20px 16px;
+    border-radius: 20px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(255, 255, 255, 0.13),
+        rgba(255, 255, 255, 0.04)
+    );
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.16),
+        0 8px 24px rgba(0, 0, 0, 0.08);
+
+    color: #ffffff;
+}
+
+.sidebar .weekly-goal h4 {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    margin: 0 0 16px;
+
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.sidebar .weekly-goal h4 i {
+    color: #b7e8cc;
+}
+
+.sidebar .weekly-goal .bar {
+    width: 100%;
+    height: 8px;
+
+    border-radius: 50px;
+    background: rgba(255, 255, 255, 0.15);
+
+    overflow: hidden;
+}
+
+.sidebar .weekly-goal .bar span {
+    display: block;
+    height: 100%;
+
+    border-radius: 50px;
+
+    background: linear-gradient(
+        90deg,
+        #72c69c,
+        #c6f5d7
+    );
+
+    box-shadow: 0 0 12px rgba(167, 232, 194, 0.45);
+
+    transition: width 0.5s ease;
+}
+
+.sidebar .weekly-goal p {
+    margin: 12px 0 18px;
+
+    font-size: 12px;
+    line-height: 1.5;
+
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.sidebar .weekly-goal a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 12px 14px;
+    border-radius: 12px;
+
+    background: rgba(255, 255, 255, 0.07);
+
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+
+    transition: all 0.25s ease;
+}
+
+.sidebar .weekly-goal a:hover {
+    background: rgba(255, 255, 255, 0.18);
+
+    box-shadow:
+        0 0 16px rgba(255, 255, 255, 0.12);
+
+    transform: translateY(-2px);
+}
